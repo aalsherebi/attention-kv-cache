@@ -1,0 +1,23 @@
+# Compiled binary
+a1
+a1.dSYM/
+*.o
+
+# Test output files
+myout.txt
+*.out
+
+# macOS
+.DS_Store
+
+# Python cache (optional_tools)
+__pycache__/
+*.py[cod]
+
+# Claude / AI tool internals
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Virtual env (for optional_tools)
+venv/

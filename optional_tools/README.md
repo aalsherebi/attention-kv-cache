@@ -1,0 +1,1 @@
+See [assignment1/optional/toy-demo/](https://gateway.cohney.info/foa/2026s1/assignment1/optional/toy-demo/) for details on what these scripts are for.
